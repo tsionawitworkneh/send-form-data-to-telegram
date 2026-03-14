@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <form id="contactForm" class="contact-form">
+        <h2>Send us a Message</h2>
+
+        <div class="input-group">
+            <input type="text" name="name" placeholder="Your Name" required>
+        </div>
+
+        <div class="input-group">
+            <input type="email" name="email" placeholder="Your Email" required>
+        </div>
+
+        <div class="input-group">
+            <textarea name="message" placeholder="Your Message" rows="4" required></textarea>
+        </div>
+
+        <div class="file-upload">
+            <label>Optional Image</label>
+            <input type="file" name="photo" accept="image/*">
+        </div>
+
+        <button type="submit" id="btn">Send to Telegram</button>
+
+        <p id="status"></p>
+    </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
